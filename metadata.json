@@ -1,0 +1,6 @@
+{
+  "name": "Unified Operations Management System",
+  "description": "Consolidated reporting and operations ledger unifying Forest, Lime Kiln, Stone Mine, and Truck List modules on a shared Supabase backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
