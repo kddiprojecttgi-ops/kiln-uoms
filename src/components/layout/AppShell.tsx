@@ -7,6 +7,7 @@ import {
   Trees,
 } from 'lucide-react';
 import { ModuleKey } from '../../types/operations';
+import { PWAInstallButton } from '../common/PWAInstallButton';
 
 export interface NavItem {
   key: ModuleKey;
@@ -146,7 +147,8 @@ export function AppShell({
             </div>
           </div>
 
-          <div className="flex items-center gap-2.5 shrink-0">
+          <div className="flex items-center gap-2 shrink-0">
+            <PWAInstallButton />
             {onGlobalRefresh && (
               <button
                 type="button"
